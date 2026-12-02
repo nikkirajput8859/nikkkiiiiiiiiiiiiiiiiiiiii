@@ -45,10 +45,7 @@ h3{font-size:15px}.log{height:310px;overflow:auto;border:1px solid #e7ebf3;borde
         <label>Email Subject<input id="subject" required maxlength="250" placeholder="Email subject"></label>
       </div>
       <label>Message body
-        <textarea id="body" rows="9" required placeholder="Hello {{name}},
-
-Here is your update.
-Reference ID: {{ref_code}}"></textarea>
+        <textarea id="body" rows="9" required placeholder="Hello {{name}},&#10;&#10;Here is your update.&#10;Reference ID: {{ref_code}}"></textarea>
       </label>
       <label class="check"><input id="isHtml" type="checkbox"> Message body is HTML</label>
       <p class="muted">Use {{name}}, {{email}}, or {{ref_code}} anywhere in subject or body. Each email automatically gets a unique reference ID.</p>
@@ -66,8 +63,7 @@ Reference ID: {{ref_code}}"></textarea>
         <span id="recipientCount" class="pill">0 found</span>
       </div>
       <label>
-        <textarea id="recipients" rows="6" required form="sendForm" placeholder="person@example.com
-another@example.com"></textarea>
+        <textarea id="recipients" rows="6" required form="sendForm" placeholder="person@example.com&#10;another@example.com"></textarea>
       </label>
       <label class="check">
         <input id="consent" type="checkbox" required form="sendForm"> I confirm these recipients agreed to receive this email.
